@@ -1,0 +1,94 @@
+{
+  "city": "Vila do Calçamento",
+  "order": "chrono",
+  "stops": [
+    {
+      "name": "Forte do Morro",
+      "type": "fort",
+      "year": 1698,
+      "x_m": -220,
+      "y_m": -140,
+      "visit_min": 50,
+      "story_en": "The hill fort watched the river crossing; every later street in town still bends toward its gate.",
+      "story_pt": "O forte do morro vigiava a travessia do rio; toda rua posterior da vila ainda se curva para o seu portão.",
+      "story_es": "El fuerte del cerro vigilaba el cruce del río; cada calle posterior del pueblo aún se curva hacia su puerta."
+    },
+    {
+      "name": "Largo da Matriz",
+      "type": "square",
+      "year": 1712,
+      "x_m": 0,
+      "y_m": 0,
+      "visit_min": 25,
+      "story_en": "The main square was laid out in stone so market carts could turn without sinking in the rainy season.",
+      "story_pt": "O largo principal foi calçado em pedra para as carroças do mercado girarem sem atolar na estação das chuvas.",
+      "story_es": "La plaza principal se empedró para que los carros del mercado giraran sin atascarse en la época de lluvias."
+    },
+    {
+      "name": "Igreja de Pedra",
+      "type": "church",
+      "year": 1738,
+      "x_m": 180,
+      "y_m": 60,
+      "visit_min": 35,
+      "story_en": "Quarrymen signed the church blocks with small chisel marks; forty different marks survive on the south wall.",
+      "story_pt": "Os canteiros assinaram os blocos da igreja com pequenas marcas de cinzel; quarenta marcas diferentes sobrevivem na parede sul.",
+      "story_es": "Los canteros firmaron los bloques de la iglesia con pequeñas marcas de cincel; cuarenta marcas distintas sobreviven en el muro sur."
+    },
+    {
+      "name": "Casa do Ouvidor",
+      "type": "museum",
+      "year": 1756,
+      "x_m": 320,
+      "y_m": 140,
+      "visit_min": 40,
+      "story_en": "The magistrate's house is now the town museum; its ledger room still smells of ink, wax and dust.",
+      "story_pt": "A casa do ouvidor hoje é o museu da vila; sua sala de livros ainda cheira a tinta, cera e poeira.",
+      "story_es": "La casa del magistrado hoy es el museo del pueblo; su sala de libros aún huele a tinta, cera y polvo."
+    },
+    {
+      "name": "Rua das Pedras",
+      "type": "street",
+      "year": 1769,
+      "x_m": 470,
+      "y_m": 110,
+      "visit_min": 20,
+      "story_en": "Each household paved the stretch in front of its door, so the cobbles change pattern house by house.",
+      "story_pt": "Cada família calçou o trecho diante da sua porta, por isso o padrão das pedras muda de casa em casa.",
+      "story_es": "Cada familia empedró el tramo frente a su puerta, por eso el patrón de las piedras cambia de casa en casa."
+    },
+    {
+      "name": "Mercado Velho",
+      "type": "market",
+      "year": 1804,
+      "x_m": 610,
+      "y_m": 210,
+      "visit_min": 30,
+      "story_en": "The old market roof was raised on ship timbers, and stallholders still argue over the oldest corner pitch.",
+      "story_pt": "O telhado do mercado velho foi erguido com madeiras de navio, e os feirantes ainda disputam o ponto de esquina mais antigo.",
+      "story_es": "El techo del mercado viejo se levantó con maderas de barco, y los vendedores aún disputan el puesto de esquina más antiguo."
+    },
+    {
+      "name": "Ponte do Arco",
+      "type": "bridge",
+      "year": 1831,
+      "x_m": 760,
+      "y_m": 300,
+      "visit_min": 15,
+      "story_en": "The single-arch bridge replaced a ferry; its keystone carries the mason's initials and the flood line of 1859.",
+      "story_pt": "A ponte de um só arco substituiu uma balsa; sua pedra de fecho traz as iniciais do pedreiro e a marca da cheia de 1859.",
+      "story_es": "El puente de un solo arco sustituyó a una balsa; su piedra clave lleva las iniciales del albañil y la marca de la crecida de 1859."
+    },
+    {
+      "name": "Teatro da Vila",
+      "type": "theatre",
+      "year": 1897,
+      "x_m": 900,
+      "y_m": 260,
+      "visit_min": 45,
+      "story_en": "The little theatre opened with a travelling opera company; the painted curtain still shows the town as it looked then.",
+      "story_pt": "O teatrinho abriu com uma companhia de ópera itinerante; a cortina pintada ainda mostra a vila como era na época.",
+      "story_es": "El teatrito abrió con una compañía de ópera itinerante; el telón pintado aún muestra el pueblo como era entonces."
+    }
+  ]
+}
