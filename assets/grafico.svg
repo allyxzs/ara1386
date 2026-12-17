@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Historic stops timeline">
+<rect width="880" height="460" fill="#1a1206"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fdf3e0">ARA 1386 — Walking timeline (oldest to newest)</text>
+<line x1="60" y1="390" x2="840" y2="390" stroke="#b45309" stroke-width="3"/>
+<rect x="81.5" y="140.0" width="54.6" height="250.0" rx="8" fill="#d97706"/>
+<circle cx="108.8" cy="122.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="108.8" y="127.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">1</text>
+<text x="108.8" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1698</text>
+<text x="108.8" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Forte do Morro</text>
+<rect x="178.9" y="265.0" width="54.6" height="125.0" rx="8" fill="#d97706"/>
+<circle cx="206.2" cy="247.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="206.2" y="252.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">2</text>
+<text x="206.2" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1712</text>
+<text x="206.2" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Largo da Matriz</text>
+<rect x="276.4" y="215.0" width="54.6" height="175.0" rx="8" fill="#d97706"/>
+<circle cx="303.8" cy="197.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="303.8" y="202.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">3</text>
+<text x="303.8" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1738</text>
+<text x="303.8" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Igreja de Pedra</text>
+<rect x="373.9" y="190.0" width="54.6" height="200.0" rx="8" fill="#d97706"/>
+<circle cx="401.2" cy="172.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="401.2" y="177.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">4</text>
+<text x="401.2" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1756</text>
+<text x="401.2" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Casa do Ouvidor</text>
+<rect x="471.4" y="290.0" width="54.6" height="100.0" rx="8" fill="#d97706"/>
+<circle cx="498.8" cy="272.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="498.8" y="277.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">5</text>
+<text x="498.8" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1769</text>
+<text x="498.8" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Rua das Pedras</text>
+<rect x="569.0" y="240.0" width="54.6" height="150.0" rx="8" fill="#d97706"/>
+<circle cx="596.2" cy="222.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="596.2" y="227.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">6</text>
+<text x="596.2" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1804</text>
+<text x="596.2" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Mercado Velho</text>
+<rect x="666.5" y="315.0" width="54.6" height="75.0" rx="8" fill="#d97706"/>
+<circle cx="693.8" cy="297.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="693.8" y="302.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">7</text>
+<text x="693.8" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1831</text>
+<text x="693.8" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Ponte do Arco</text>
+<rect x="764.0" y="165.0" width="54.6" height="225.0" rx="8" fill="#d97706"/>
+<circle cx="791.2" cy="147.0" r="11" fill="#f59e0b" stroke="#fdf3e0" stroke-width="2"/>
+<text x="791.2" y="152.0" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1a1206">8</text>
+<text x="791.2" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#fde68a">1897</text>
+<text x="791.2" y="438" text-anchor="middle" font-family="monospace" font-size="11" fill="#e7c07a">Teatro da Vila</text>
+<text x="40" y="86" font-family="monospace" font-size="15" fill="#e7c07a">8 stops · 199 years · 1257 m on foot · 277 min total</text>
+</svg>
